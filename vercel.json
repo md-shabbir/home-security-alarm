@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/home_security_alarm.html" }
+  ]
+}
